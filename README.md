@@ -1,7 +1,7 @@
 <br />
 <div align="center">
-  <a href="git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git">
-    <img src="git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git/ReadMe_files/MRI-animinated.gif" alt="logo" width="125" height="125">
+  <a href="https://github.com/sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning">
+    <img src="ReadMe_files/MRI-animinated.gif" alt="logo" width="125" height="125">
   </a>
 
 <h3 align="center">Brain Tumor Classification Using Deep Learning Algorithms</h3>
@@ -9,7 +9,7 @@
   <p align="center">
     SPPU
     <br />
-    <a href="git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git">Project Repository</a>
+    <a href="https://github.com/sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning">Project Repository</a>
     ·
     <a href="https://github.com/kadamankitaa">Ankita Kadam</a>
     ·
@@ -42,21 +42,21 @@ In this project, we propose comparative studies of various deep learning models 
 
 ## Demo
 <div align="center">
-<img src="git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git/ReadMe_files/BE%20Project%20demo.gif" alt="logo" width="60%" height="400">
+<img src="ReadMe_files/BE%20Project%20demo.gif" alt="logo" width="60%" height="400">
 </div> 
 
 ## DataSet
 Dataset: [Kaggle](https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-classification-mri)
 
 <div align="left">
-  <a href="git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git">
-    <img src="git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git/ReadMe_files/dataset_description.png" alt="dataset_description" width="200" height="400">
+  <a href="https://github.com/sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning">
+    <img src="ReadMe_files/dataset_description.png" alt="dataset_description" width="200" height="400">
   </a>
   </div>
 
 ## Contributing to the project:
 
-*   Fork the [Master Branch](git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git)
+*   Fork the [Master Branch](https://github.com/sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning)
 *   Clone your branch
 *   If you want to contribute by adding your classification model, create a new folder inside ```Contributions/Your_Name```
 *   Make sure to add a detailed README File.
@@ -64,11 +64,11 @@ Dataset: [Kaggle](https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-clas
 
 
 ##  Related Repositories:
-* [Data Set](git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git)
+* [Data Set](https://github.com/sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning)
 * [HuggingFace](https://huggingface.co/datasets/sartajbhuvaji/Brain-Tumor-Classification)
 * [Website](https://sartajbhuvaji.github.io/Brain-Tumor-Classification-Website/) 
-* [Primary Repo](git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git) 
-* [Runner](git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git)
+* [Primary Repo](https://github.com/sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning) 
+* [Runner](https://github.com/sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning)
 * [Kaggle](https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-classification-mri)
 * [Medium Article](https://medium.com/@sartajbhuvaji/brain-tumor-classification-546a72d4103b)
 
