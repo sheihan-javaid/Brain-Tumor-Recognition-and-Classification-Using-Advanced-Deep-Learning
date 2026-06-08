@@ -1,7 +1,7 @@
 <br />
 <div align="center">
-  <a href="https://github.com/SartajBhuvaji/Data-Science-Project/tree/main/">
-    <img src="https://github.com/SartajBhuvaji/Brain-Tumor-Classification-Using-Deep-Learning-Algorithms/blob/master/ReadMe_files/MRI-animinated.gif" alt="logo" width="125" height="125">
+  <a href="git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git">
+    <img src="git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git/ReadMe_files/MRI-animinated.gif" alt="logo" width="125" height="125">
   </a>
 
 <h3 align="center">Brain Tumor Classification Using Deep Learning Algorithms</h3>
@@ -9,7 +9,7 @@
   <p align="center">
     SPPU
     <br />
-    <a href="https://github.com/SartajBhuvaji">Sartaj Bhuvaji</a>
+    <a href="git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git">Project Repository</a>
     ·
     <a href="https://github.com/kadamankitaa">Ankita Kadam</a>
     ·
@@ -42,21 +42,21 @@ In this project, we propose comparative studies of various deep learning models 
 
 ## Demo
 <div align="center">
-<img src="https://github.com/SartajBhuvaji/Brain-Tumor-Classification-Using-Deep-Learning-Algorithms/blob/master/ReadMe_files/BE%20Project%20demo.gif" alt="logo" width="60%" height="400">
+<img src="git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git/ReadMe_files/BE%20Project%20demo.gif" alt="logo" width="60%" height="400">
 </div> 
 
 ## DataSet
 Dataset: [Kaggle](https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-classification-mri)
 
 <div align="left">
-  <a href="https://github.com/SartajBhuvaji/Data-Science-Project/tree/main/">
-    <img src="https://github.com/SartajBhuvaji/Brain-Tumor-Classification-Using-Deep-Learning-Algorithms/blob/master/ReadMe_files/dataset_description.png" alt="dataset_description" width="200" height="400">
+  <a href="git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git">
+    <img src="git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git/ReadMe_files/dataset_description.png" alt="dataset_description" width="200" height="400">
   </a>
   </div>
 
 ## Contributing to the project:
 
-*   Fork the [Master Branch](https://github.com/SartajBhuvaji/Brain-Tumor-Classification-Using-Deep-Learning-Algorithms)
+*   Fork the [Master Branch](git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git)
 *   Clone your branch
 *   If you want to contribute by adding your classification model, create a new folder inside ```Contributions/Your_Name```
 *   Make sure to add a detailed README File.
@@ -64,11 +64,11 @@ Dataset: [Kaggle](https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-clas
 
 
 ##  Related Repositories:
-* [Data Set](https://github.com/SartajBhuvaji/Brain-Tumor-Classification-DataSet/)
+* [Data Set](git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git)
 * [HuggingFace](https://huggingface.co/datasets/sartajbhuvaji/Brain-Tumor-Classification)
 * [Website](https://sartajbhuvaji.github.io/Brain-Tumor-Classification-Website/) 
-* [Primary Repo](https://github.com/SartajBhuvaji/Brain-Tumor-Classification-Using-Deep-Learning-Algorithms/tree/master) 
-* [Runner](https://github.com/SartajBhuvaji/Brain-Tumor-Classification-Using-Deep-Learning-Algorithms-Runner)
+* [Primary Repo](git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git) 
+* [Runner](git@github.com:sheihan-javaid/Brain-Tumor-Recognition-and-Classification-Using-Advanced-Deep-Learning.git)
 * [Kaggle](https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-classification-mri)
 * [Medium Article](https://medium.com/@sartajbhuvaji/brain-tumor-classification-546a72d4103b)
 
@@ -76,12 +76,6 @@ Dataset: [Kaggle](https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-clas
 * @article{kadam2021brain, title={Brain tumor classification using deep learning algorithms}, author={Kadam, Ankita and Bhuvaji, Sartaj and Deshpande, Sujit}, journal={Int. J. Res. Appl. Sci. Eng. Technol}, volume={9}, pages={417--426}, year={2021} }
 
 * @article{bhuvaji2020brain, title={Brain tumor classification (MRI)}, author={Bhuvaji, Sartaj and Kadam, Ankita and Bhumkar, Prajakta and Dedge, Sameer and Kanchan, Swati}, journal={Kaggle}, volume={10}, year={2020} }
-
-## Other Collaborators
-* [Aditya Patil](https://github.com/Adityathere)
-* [Fatih Sen](https://github.com/fatihsen20)
-* [Vishwesh Salodkar](https://github.com/VishweshSalodkar)
-##
 <div>
   
 [![Python 3.7](https://img.shields.io/badge/python-3.7-blue.svg)](https://www.python.org/downloads/release/python-370/)
